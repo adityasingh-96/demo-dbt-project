@@ -3,21 +3,19 @@ demo_dbt:
   outputs:
     dev:
       type: snowflake
-      account: "UGKSQFE-YG31353"
-      user: "DBT_UI_SVC"
-      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH', '/root/.snowflake/rsa_key.p8') }}"
-      role: DBT_UI_ROLE
-      database: DBT_DEMO
-      warehouse: DBT_WH
+      account: ""
+      user: ""
+      role: DBT_POC_ROLE
+      database: DBT_MIGRATION_POC
+      warehouse: DBT_POC_WH
       schema: DEV
       threads: 4
     prod:
       type: snowflake
-      account: "UGKSQFE-YG31353"
-      user: "DBT_UI_SVC"
-      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH', '/root/.snowflake/rsa_key.p8') }}"
-      role: DBT_UI_ROLE
-      database: DBT_DEMO
-      warehouse: DBT_WH
+      account: ""
+      user: ""
+      role: DBT_POC_ROLE
+      database: DBT_MIGRATION_POC
+      warehouse: DBT_POC_WH
       schema: PROD
       threads: 4
